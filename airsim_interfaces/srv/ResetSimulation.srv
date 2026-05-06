@@ -1,0 +1,6 @@
+# ResetSimulation.srv
+# Request (empty, we just call the service)
+---
+# Response
+bool success
+string message
